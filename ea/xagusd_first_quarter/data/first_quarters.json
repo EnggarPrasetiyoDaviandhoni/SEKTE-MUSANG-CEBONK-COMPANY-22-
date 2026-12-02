@@ -2,8 +2,8 @@
   "model": "CEBONK_XAG_FIRST_QUARTER_V1",
   "status": "READY",
   "source_engine": "astronomy-engine@2.1.19",
-  "generated_epoch": 1796034027,
-  "expires_epoch": 1796379627,
+  "generated_epoch": 1796252983,
+  "expires_epoch": 1796598583,
   "first_quarters": [
     {
       "phase_epoch": 1797486195,
@@ -68,6 +68,11 @@
     {
       "phase_epoch": 1828070567,
       "utc_date": "2027-12-06",
+      "moon_phase": "FIRST_QUARTER"
+    },
+    {
+      "phase_epoch": 1830649266,
+      "utc_date": "2028-01-05",
       "moon_phase": "FIRST_QUARTER"
     }
   ]
