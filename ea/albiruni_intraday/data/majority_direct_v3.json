@@ -8,7 +8,7 @@
   "core_epoch": 1796367732,
   "end_epoch": 1796403600,
   "valid_until_epoch": 1796403600,
-  "published_epoch": 1796331538,
+  "published_epoch": 1796335643,
   "aspect": "Mercury/Jupiter Square 90deg orb 0.839deg",
   "phase": "APPLYING",
   "buy_aspects": 2,
@@ -45,7 +45,7 @@
     "directionRule": "ASPECT_COUNT_MAJORITY_V2",
     "dominant": "BUY"
   },
-  "generated_at_utc": "2026-12-03T20:58:58.000Z",
+  "generated_at_utc": "2026-12-03T22:07:23.000Z",
   "candidate_entry_wib": "2026-12-04 00:15:00 WIB",
   "start_wib": "2026-12-04 00:00:00 WIB",
   "core_wib": "2026-12-04 14:02:12 WIB",
