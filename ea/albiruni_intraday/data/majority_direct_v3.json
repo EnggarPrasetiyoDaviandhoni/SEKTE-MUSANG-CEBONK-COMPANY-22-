@@ -8,7 +8,7 @@
   "core_epoch": 1796995404,
   "end_epoch": 1797008400,
   "valid_until_epoch": 1797008400,
-  "published_epoch": 1796986430,
+  "published_epoch": 1796990518,
   "aspect": "Mercury/Saturn Trine 120deg orb 1.287deg",
   "phase": "APPLYING",
   "buy_aspects": 0,
@@ -45,7 +45,7 @@
     "directionRule": "ASPECT_COUNT_MAJORITY_V2",
     "dominant": "SELL"
   },
-  "generated_at_utc": "2026-12-11T10:53:50.000Z",
+  "generated_at_utc": "2026-12-11T12:01:58.000Z",
   "candidate_entry_wib": "2026-12-11 00:15:00 WIB",
   "start_wib": "2026-12-11 00:00:00 WIB",
   "core_wib": "2026-12-11 20:23:24 WIB",
