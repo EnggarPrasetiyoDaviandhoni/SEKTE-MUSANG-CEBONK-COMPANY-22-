@@ -2,38 +2,47 @@
   "model": "ASTRO_WEEKLY_V1",
   "source": "Website CebonkCore V1 + CebonkAstroWeekly",
   "experimental": true,
-  "week_monday_wib": "2026-12-07",
+  "week_monday_wib": "2026-12-14",
   "week_direction": "BUY",
   "total_slots": 1080,
-  "buy_minutes": 1510,
-  "sell_minutes": 1225,
+  "buy_minutes": 2735,
+  "sell_minutes": 25,
   "windows": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "direction": "BUY",
-      "start_epoch": 1796943600,
-      "core_epoch": 1796995500,
-      "end_epoch": 1797008400,
+      "start_epoch": 1797202800,
+      "core_epoch": 1797255900,
+      "end_epoch": 1797267600,
       "minutes": 1080,
-      "aspects_at_core": "Mercury Trine Saturn (orb 0.00 deg; TEPAT) | Venus Sextile Mars (orb 0.40 deg; MENDEKAT)"
+      "aspects_at_core": "Sun Sextile Moon (orb 0.01 deg; TEPAT) | Uranus Trine Pluto (orb 0.96 deg; MENJAUH)"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-18",
       "direction": "BUY",
-      "start_epoch": 1796896800,
-      "core_epoch": 1796910000,
-      "end_epoch": 1796919000,
-      "minutes": 370,
-      "aspects_at_core": "Moon Trine Mars (orb 0.00 deg; TEPAT) | Venus Sextile Mars (orb 0.85 deg; MENDEKAT)"
+      "start_epoch": 1797548400,
+      "core_epoch": 1797612900,
+      "end_epoch": 1797613200,
+      "minutes": 1080,
+      "aspects_at_core": "Sun Trine Jupiter (orb 0.19 deg; MENDEKAT) | Uranus Trine Pluto (orb 1.22 deg; MENJAUH)"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-17",
       "direction": "BUY",
-      "start_epoch": 1796709600,
-      "core_epoch": 1796712600,
-      "end_epoch": 1796713200,
-      "minutes": 60,
-      "aspects_at_core": "Moon Trine Saturn (orb 0.01 deg; TEPAT) | Uranus Trine Pluto (orb 0.56 deg; MENJAUH)"
+      "start_epoch": 1797499200,
+      "core_epoch": 1797526500,
+      "end_epoch": 1797526800,
+      "minutes": 460,
+      "aspects_at_core": "Sun Trine Jupiter (orb 1.23 deg; MENDEKAT) | Uranus Trine Pluto (orb 1.16 deg; MENJAUH)"
+    },
+    {
+      "date": "2026-12-16",
+      "direction": "BUY",
+      "start_epoch": 1797375600,
+      "core_epoch": 1797375600,
+      "end_epoch": 1797382500,
+      "minutes": 115,
+      "aspects_at_core": "Moon Trine Venus (orb 0.70 deg; MENJAUH) | Uranus Trine Pluto (orb 1.05 deg; MENJAUH)"
     }
   ],
   "status": "READY"
