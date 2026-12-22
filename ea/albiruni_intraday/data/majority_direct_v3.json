@@ -8,7 +8,7 @@
   "core_epoch": 1797938475,
   "end_epoch": 1797949952,
   "valid_until_epoch": 1797949952,
-  "published_epoch": 1797907191,
+  "published_epoch": 1797911771,
   "aspect": "Moon/Saturn Sextile 60deg orb 1.786deg",
   "phase": "APPLYING",
   "buy_aspects": 0,
@@ -45,7 +45,7 @@
     "directionRule": "ASPECT_COUNT_MAJORITY_V2",
     "dominant": "SELL"
   },
-  "generated_at_utc": "2026-12-22T02:39:51.000Z",
+  "generated_at_utc": "2026-12-22T03:56:11.000Z",
   "candidate_entry_wib": "2026-12-22 15:30:00 WIB",
   "start_wib": "2026-12-22 15:15:00 WIB",
   "core_wib": "2026-12-22 18:21:15 WIB",
