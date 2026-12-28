@@ -8,7 +8,7 @@
   "core_epoch": 1798467197,
   "end_epoch": 1798477200,
   "valid_until_epoch": 1798477200,
-  "published_epoch": 1798396076,
+  "published_epoch": 1798419776,
   "aspect": "Moon/Mars Konjungsi 0deg orb 1.714deg",
   "phase": "APPLYING",
   "buy_aspects": 1,
@@ -45,7 +45,7 @@
     "directionRule": "ASPECT_COUNT_MAJORITY_V2",
     "dominant": "SELL"
   },
-  "generated_at_utc": "2026-12-27T18:27:56.000Z",
+  "generated_at_utc": "2026-12-28T01:02:56.000Z",
   "candidate_entry_wib": "2026-12-28 18:15:00 WIB",
   "start_wib": "2026-12-28 18:00:00 WIB",
   "core_wib": "2026-12-28 21:13:17 WIB",
