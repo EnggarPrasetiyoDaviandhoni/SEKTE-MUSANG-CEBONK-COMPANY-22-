@@ -8,7 +8,7 @@
   "core_epoch": 0,
   "end_epoch": 0,
   "valid_until_epoch": 0,
-  "published_epoch": 1798515688,
+  "published_epoch": 1798519133,
   "aspect": "NONE",
   "phase": "NONE",
   "buy_aspects": 0,
@@ -35,7 +35,7 @@
     "directionRule": "ASPECT_COUNT_MAJORITY_V2",
     "dominant": "SELL"
   },
-  "generated_at_utc": "2026-12-29T03:41:28.000Z",
+  "generated_at_utc": "2026-12-29T04:38:53.000Z",
   "candidate_entry_wib": null,
   "start_wib": null,
   "core_wib": null,
