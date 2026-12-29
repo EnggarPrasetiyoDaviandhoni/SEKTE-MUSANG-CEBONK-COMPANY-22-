@@ -1,2 +1,2 @@
 model,date_wib,signal_id,direction,start_epoch,entry_epoch,core_epoch,end_epoch,valid_until_epoch,published_epoch,aspect,phase,buy_aspects,sell_aspects
-ALBIRUNI_MAJORITY_DIRECT_V3,2026-12-28,AB-20261228-SELL-17984671976,SELL,1798455600,1798456500,1798467197,1798477200,1798477200,1798426305,Moon/Mars Konjungsi 0deg orb 1.714deg,APPLYING,1,2
+ALBIRUNI_MAJORITY_DIRECT_V3,2026-12-29,NONE,WAIT,0,0,0,0,0,1798515688,NONE,NONE,0,0
