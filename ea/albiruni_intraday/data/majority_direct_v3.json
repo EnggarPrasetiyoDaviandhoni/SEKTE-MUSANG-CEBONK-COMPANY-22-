@@ -8,7 +8,7 @@
   "core_epoch": 1798759840,
   "end_epoch": 1798785900,
   "valid_until_epoch": 1798785900,
-  "published_epoch": 1798768427,
+  "published_epoch": 1798775326,
   "aspect": "Mercury/Mars Trine 120deg orb 0.388deg",
   "phase": "APPLYING",
   "buy_aspects": 1,
@@ -45,7 +45,7 @@
     "directionRule": "ASPECT_COUNT_MAJORITY_V2",
     "dominant": "SELL"
   },
-  "generated_at_utc": "2027-01-01T01:53:47.000Z",
+  "generated_at_utc": "2027-01-01T03:48:46.000Z",
   "candidate_entry_wib": "2027-01-01 00:15:00 WIB",
   "start_wib": "2027-01-01 00:00:00 WIB",
   "core_wib": "2027-01-01 06:30:40 WIB",
