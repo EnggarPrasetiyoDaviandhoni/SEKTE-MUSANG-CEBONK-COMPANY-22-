@@ -2,8 +2,8 @@
   "model": "CEBONK_XAG_FIRST_QUARTER_V1",
   "status": "READY",
   "source_engine": "astronomy-engine@2.1.19",
-  "generated_epoch": 1798793206,
-  "expires_epoch": 1799138806,
+  "generated_epoch": 1798877458,
+  "expires_epoch": 1799223058,
   "first_quarters": [
     {
       "phase_epoch": 1800045305,
